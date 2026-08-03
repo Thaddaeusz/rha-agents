@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RHA — Robinhood Agent Assets</title>
+  <meta name="description" content="AI agent assets on Robinhood Chain. Acquire agents, launch on Pons. CA Coming Soon." />
+  <meta name="theme-color" content="#00C805" />
+  <meta property="og:title" content="RHA — Robinhood Agent Assets" />
+  <meta property="og:description" content="AI agents on Robinhood Chain. Launch on Pons." />
+  <meta property="og:image" content="assets/images/agent-0.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RHA — Robinhood Agent Assets" />
+  <meta name="twitter:description" content="AI agents on Robinhood Chain. Launch on Pons. CA Coming Soon." />
+  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- NAV -->
+    <nav class="nav" aria-label="Main">
+      <a class="nav-logo" href="/" aria-label="RHA home">
+        <img src="assets/images/logo.jpg" alt="RHA" width="48" height="48" />
+        <span class="brand-text">
+          <strong>RHA</strong>
+          <span>Robinhood Agent Assets</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <div class="nav-links">
+          <a class="icon-btn" href="#activity" title="Activity" aria-label="Activity">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+          </a>
+          <a class="icon-btn" href="#about" title="Docs" aria-label="Docs">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          </a>
+          <!-- X — waiting for link -->
+          <span class="icon-btn disabled" title="X — coming soon" aria-label="X coming soon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </span>
+          <a class="icon-btn pons" href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer" title="Pons Launchpad">PONS</a>
+        </div>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <span class="btn-connect" aria-hidden="true">Connect wallet</span>
+        <button type="button" class="menu-toggle" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M1.25 3.25A.75.75 0 0 1 2 2.5h12A.75.75 0 0 1 14 4H2a.75.75 0 0 1-.75-.75m0 4.75A.75.75 0 0 1 2 7.25h12a.75.75 0 0 1 0 1.5H2A.75.75 0 0 1 1.25 8M2 12a.75.75 0 0 0 0 1.5h12a.75.75 0 0 0 0-1.5z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="#activity">Activity</a>
+      <a href="#about">About</a>
+      <a href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">Pons Launchpad</a>
+      <a href="#ca">Contract Address</a>
+      <span class="disabled">X — Coming Soon</span>
+    </div>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-label="Featured agents">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <!-- stats strip (desktop) -->
+          <div class="stats-strip">
+            <div class="stats-list">
+              <div class="stat-chip"><span class="dot"></span>Chain <strong>Robinhood</strong></div>
+              <div class="stat-chip"><span class="dot"></span>Agents <strong>7</strong></div>
+              <div class="stat-chip"><span class="dot"></span>Launch <strong>Pons</strong></div>
+              <div class="stat-chip"><span class="dot"></span>CA <strong class="soon">Coming Soon</strong></div>
+              <div class="stat-chip"><span class="dot"></span>Style <strong>AI Agent</strong></div>
+            </div>
+            <div class="stats-actions">
+              <a href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">View Pool</a>
+              <a href="#ca">CA</a>
+            </div>
+          </div>
+
+          <div class="hero-grid">
+            <!-- FAN OF CARDS -->
+            <div class="fan-area">
+              <div class="fan-stage">
+                <div class="fan" id="fan" aria-label="Agent prize cards"></div>
+                <p class="fan-hint">AI agents on <span>Robinhood Chain</span> · swipe or click to inspect</p>
+              </div>
+            </div>
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar" id="ca">
+              <div class="sidebar-head">
+                <span>Acquire agent</span>
+                <span>Pool</span>
+              </div>
+              <div class="sidebar-body">
+                <div class="chain-pill">
+                  <span class="pulse" aria-hidden="true"></span>
+                  Robinhood Chain · AI Agent
+                </div>
+
+                <div>
+                  <p class="field-label">Quantity</p>
+                  <div class="qty-row">
+                    <button type="button" id="qty-minus" aria-label="Decrease">−</button>
+                    <input type="text" id="qty" value="1" readonly inputmode="numeric" aria-label="Quantity" />
+                    <button type="button" id="qty-plus" aria-label="Increase">+</button>
+                  </div>
+                </div>
+
+                <p class="price-line">
+                  <strong id="qty-label">1</strong> Agent ·
+                  <span class="live">Purchases Live Soon</span> ·
+                  CA <strong class="soon-text">Coming Soon</strong>
+                </p>
+
+                <a class="btn-primary" href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">
+                  Launch on Pons
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 8h9M9 4.5l3.5 3.5L9 11.5"/></svg>
+                </a>
+
+                <div>
+                  <p class="field-label">Contract address</p>
+                  <div class="ca-box">
+                    <input type="text" id="contract-address" value="Coming Soon" readonly />
+                    <button type="button" id="copy-ca" aria-label="Copy CA" title="Copy">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- X disabled until user sends link -->
+                <span class="btn-ghost-block disabled" title="X — waiting for link">X — Coming Soon</span>
+
+                <p class="note">
+                  Safe batch max is 1 agent for this pool.
+                  <a href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">Trade on Pons</a>.
+                  CA &amp; X will be updated when you send them.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTIVITY TABLE -->
+      <section class="activity" id="activity">
+        <div class="activity-inner">
+          <div class="activity-head">
+            <div class="tabs" role="tablist">
+              <button type="button" class="active" data-tab="recent">Recent</button>
+              <button type="button" data-tab="top">Top</button>
+              <button type="button" data-tab="pool">Pool</button>
+            </div>
+            <span class="muted" style="font-size:0.8rem;font-family:var(--font-mono)">Robinhood Chain</span>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Agent</th>
+                  <th>Type</th>
+                  <th>Status</th>
+                  <th>Chain</th>
+                  <th>Value</th>
+                </tr>
+              </thead>
+              <tbody id="activity-body">
+                <!-- filled by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="about">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo-row">
+            <img src="assets/images/logo.jpg" alt="RHA" width="40" height="40" />
+            <strong>RHA™</strong>
+          </div>
+          <p>Robinhood Agent Assets — AI agents on Robinhood Chain. Acquire randomly selected agent positions. Launch &amp; trade on Pons.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Operate</h4>
+          <a href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">Pons Launchpad</a>
+          <a href="#ca">Contract Address</a>
+          <a href="#activity">Activity</a>
+          <span class="disabled">X — Coming Soon</span>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="/">Agents</a>
+          <a href="https://robinhood.com/us/en/chain/" target="_blank" rel="noopener noreferrer">Robinhood Chain</a>
+          <a href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer">Pons</a>
+          <span class="soon">CA — Coming Soon</span>
+        </div>
+        <div class="footer-col">
+          <h4>System</h4>
+          <span>AI Agent theme</span>
+          <span>7 featured agents</span>
+          <span>Robinhood green accent</span>
+          <span class="disabled">X TBA</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 RHA · Robinhood Agent Assets</span>
+        <span>not financial advice · dyor</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- floating dock -->
+  <div class="dock" aria-label="Quick links">
+    <a class="disabled" href="#" title="X — send link later" aria-label="X coming soon">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a class="pons" href="https://www.ponsfamily.com/launchpad" target="_blank" rel="noopener noreferrer" title="Pons">PONS</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
